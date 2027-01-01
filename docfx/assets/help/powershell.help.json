@@ -24,6 +24,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPBrandCenterFontPackage.html"
   },
   {
+    "cmd": "Add-PnPContainerUser",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPContainerUser.html"
+  },
+  {
     "cmd": "Add-PnPContentType",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPContentType.html"
   },
@@ -316,6 +320,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPTeamsChannel.html"
   },
   {
+    "cmd": "Add-PnPTeamsChannelApp",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPTeamsChannelApp.html"
+  },
+  {
     "cmd": "Add-PnPTeamsChannelUser",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Add-PnPTeamsChannelUser.html"
   },
@@ -508,10 +516,6 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Disable-PnPPageScheduling.html"
   },
   {
-    "cmd": "Disable-PnPPowerShellTelemetry",
-    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Disable-PnPPowerShellTelemetry.html"
-  },
-  {
     "cmd": "Disable-PnPSharingForNonOwnersOfSite",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Disable-PnPSharingForNonOwnersOfSite.html"
   },
@@ -532,6 +536,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Enable-PnPCommSite.html"
   },
   {
+    "cmd": "Enable-PnPContainer",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Enable-PnPContainer.html"
+  },
+  {
     "cmd": "Enable-PnPFeature",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Enable-PnPFeature.html"
   },
@@ -542,10 +550,6 @@
   {
     "cmd": "Enable-PnPPageScheduling",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Enable-PnPPageScheduling.html"
-  },
-  {
-    "cmd": "Enable-PnPPowerShellTelemetry",
-    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Enable-PnPPowerShellTelemetry.html"
   },
   {
     "cmd": "Enable-PnPPrivilegedIdentityManagement",
@@ -704,12 +708,20 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPContainer.html"
   },
   {
+    "cmd": "Get-PnPContainerApplication",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPContainerApplication.html"
+  },
+  {
     "cmd": "Get-PnPContainerType",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPContainerType.html"
   },
   {
     "cmd": "Get-PnPContainerTypeConfiguration",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPContainerTypeConfiguration.html"
+  },
+  {
+    "cmd": "Get-PnPContainerUser",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPContainerUser.html"
   },
   {
     "cmd": "Get-PnPContentType",
@@ -1200,10 +1212,6 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPPowerPlatformSolution.html"
   },
   {
-    "cmd": "Get-PnPPowerShellTelemetryEnabled",
-    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPPowerShellTelemetryEnabled.html"
-  },
-  {
     "cmd": "Get-PnPPrivilegedIdentityManagementEligibleAssignment",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPPrivilegedIdentityManagementEligibleAssignment.html"
   },
@@ -1440,6 +1448,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPTeamsChannel.html"
   },
   {
+    "cmd": "Get-PnPTeamsChannelApp",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPTeamsChannelApp.html"
+  },
+  {
     "cmd": "Get-PnPTeamsChannelFilesFolder",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPTeamsChannelFilesFolder.html"
   },
@@ -1526,6 +1538,10 @@
   {
     "cmd": "Get-PnPTenantRecycleBinItem",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPTenantRecycleBinItem.html"
+  },
+  {
+    "cmd": "Get-PnPTenantRenameStatus",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Get-PnPTenantRenameStatus.html"
   },
   {
     "cmd": "Get-PnPTenantRestrictedSearchAllowedList",
@@ -1828,6 +1844,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Move-PnPFolder.html"
   },
   {
+    "cmd": "Move-PnPItemProxy",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Move-PnPItemProxy.html"
+  },
+  {
     "cmd": "Move-PnPListItemToRecycleBin",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Move-PnPListItemToRecycleBin.html"
   },
@@ -1858,6 +1878,10 @@
   {
     "cmd": "New-PnPBatch",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/New-PnPBatch.html"
+  },
+  {
+    "cmd": "New-PnPContainer",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/New-PnPContainer.html"
   },
   {
     "cmd": "New-PnPContainerType",
@@ -2112,12 +2136,20 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPAvailableSiteClassification.html"
   },
   {
+    "cmd": "Remove-PnPBrandCenterFont",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPBrandCenterFont.html"
+  },
+  {
     "cmd": "Remove-PnPContainer",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPContainer.html"
   },
   {
     "cmd": "Remove-PnPContainerType",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPContainerType.html"
+  },
+  {
+    "cmd": "Remove-PnPContainerUser",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPContainerUser.html"
   },
   {
     "cmd": "Remove-PnPContentType",
@@ -2134,6 +2166,10 @@
   {
     "cmd": "Remove-PnPCustomAction",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPCustomAction.html"
+  },
+  {
+    "cmd": "Remove-PnPDeletedContainer",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPDeletedContainer.html"
   },
   {
     "cmd": "Remove-PnPDeletedMicrosoft365Group",
@@ -2456,6 +2492,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPTeamsChannel.html"
   },
   {
+    "cmd": "Remove-PnPTeamsChannelApp",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPTeamsChannelApp.html"
+  },
+  {
     "cmd": "Remove-PnPTeamsChannelUser",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Remove-PnPTeamsChannelUser.html"
   },
@@ -2752,6 +2792,30 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPBuiltInSiteTemplateSettings.html"
   },
   {
+    "cmd": "Set-PnPContainer",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainer.html"
+  },
+  {
+    "cmd": "Set-PnPContainerApplication",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainerApplication.html"
+  },
+  {
+    "cmd": "Set-PnPContainerApplicationPermission",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainerApplicationPermission.html"
+  },
+  {
+    "cmd": "Set-PnPContainerType",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainerType.html"
+  },
+  {
+    "cmd": "Set-PnPContainerTypeConfiguration",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainerTypeConfiguration.html"
+  },
+  {
+    "cmd": "Set-PnPContainerUser",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContainerUser.html"
+  },
+  {
     "cmd": "Set-PnPContentType",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPContentType.html"
   },
@@ -2966,6 +3030,10 @@
   {
     "cmd": "Set-PnPMultiGeoExperience",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPMultiGeoExperience.html"
+  },
+  {
+    "cmd": "Set-PnPOfficeFontCatalog",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Set-PnPOfficeFontCatalog.html"
   },
   {
     "cmd": "Set-PnPOrgAssetsLibrary",
@@ -3292,6 +3360,10 @@
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Stop-PnPSiteContentMove.html"
   },
   {
+    "cmd": "Stop-PnPTenantRename",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Stop-PnPTenantRename.html"
+  },
+  {
     "cmd": "Stop-PnPTraceLog",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Stop-PnPTraceLog.html"
   },
@@ -3310,6 +3382,10 @@
   {
     "cmd": "Sync-PnPAppToTeams",
     "helpUrl": "https://pnp.github.io/powershell/cmdlets/Sync-PnPAppToTeams.html"
+  },
+  {
+    "cmd": "Sync-PnPBrandCenterOfficeFont",
+    "helpUrl": "https://pnp.github.io/powershell/cmdlets/Sync-PnPBrandCenterOfficeFont.html"
   },
   {
     "cmd": "Sync-PnPSharePointUserProfilesFromAzureActiveDirectory",
